@@ -1,8 +1,16 @@
 /* Site-wide typography, colors, and spacing */
+@font-face {
+	font-family: Michroma;
+	src: url('/fonts/michroma-regular.woff2') format('woff2');
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
 :root {
 	--font-family: system-ui, sans-serif;
 	--font-body: 1rem;
-	--font-heading: clamp(2.4rem, 6vw, 4.6rem);
+	--font-heading: clamp(1.75rem, 4.5vw, 3.5rem);
 	--font-lead: clamp(1.1rem, 2vw, 1.3rem);
 	--color-text: #17242d;
 	--color-muted: #485962;
@@ -32,10 +40,15 @@ main { flex: 1; }
 img { max-width: 100%; height: auto; }
 a { color: inherit; text-underline-offset: 0.22em; }
 a:focus-visible { outline: 3px solid #2378ad; outline-offset: 4px; }
-h1, h2, h3 { margin: 0 0 0.6em; line-height: 1.13; }
-h1 { font-size: var(--font-heading); letter-spacing: -0.045em; max-width: 17ch; }
-h2 { font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -0.025em; }
-h3, .card h2 { font-size: 1.25rem; letter-spacing: -0.015em; }
+h1, h2, h3 {
+	margin: 0 0 0.6em;
+	font-family: Michroma, var(--font-family);
+	font-weight: 400;
+	line-height: 1.3;
+}
+h1 { font-size: var(--font-heading); max-width: 17ch; }
+h2 { font-size: clamp(1.55rem, 4vw, 2.35rem); }
+h3, .card h2 { font-size: 1.25rem; }
 p { margin: 0 0 1em; }
 
 .container {
