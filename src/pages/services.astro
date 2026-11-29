@@ -1,0 +1,24 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const services = [
+	{ title: 'Troubleshooting and repairs', description: 'Find the cause of tripping breakers, dead outlets, lighting problems, and other electrical issues.' },
+	{ title: 'Panel and service upgrades', description: 'Replace an older panel or plan for additional capacity based on your home’s electrical loads.' },
+	{ title: 'EV chargers', description: 'Install a dedicated home charging circuit and charger where you park.' },
+	{ title: 'Lighting, switches, and outlets', description: 'Add or replace fixtures, ceiling fans, switches, and receptacles.' },
+	{ title: 'Generator connections', description: 'Add a generator inlet and interlock or discuss a standby generator installation.' },
+	{ title: 'Hot tubs and saunas', description: 'Install dedicated circuits for spas and sauna heaters based on the equipment requirements.' },
+];
+---
+
+<SiteLayout title="Residential Electrical Services | Knight Electric" description="Explore electrical troubleshooting, panel upgrades, EV chargers, generator connections, and more from Knight Electric in Buckley, WA.">
+	<div class="container section">
+		<h1>Electrical services</h1>
+		<div class="card-grid">
+			{services.map(({ title, description }) => (
+				<article class="card"><h2>{title}</h2><p>{description}</p></article>
+			))}
+		</div>
+		<a class="button" href="/contact">Request an estimate</a>
+	</div>
+</SiteLayout>

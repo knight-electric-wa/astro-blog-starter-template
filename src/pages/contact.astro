@@ -1,0 +1,25 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { PHONE, PHONE_LINK, PHONE_NUMBER } from '../consts';
+---
+
+<SiteLayout title="Contact Knight Electric | Buckley, WA Electrician" description="Call or text Tony at Knight Electric to request an electrical estimate or schedule residential service in Pierce or King County.">
+	<div class="container section">
+		<h1>Contact Knight Electric</h1>
+		<p class="lead">Call or text Tony to request an estimate or schedule electrical service.</p>
+		<p>Based in Buckley, we serve all of Pierce and King counties.</p>
+		<div class="actions">
+			<a class="button" href={PHONE_LINK}>Call {PHONE}</a>
+			<a class="button button-outline" href={`sms:${PHONE_NUMBER}`}>Text Tony</a>
+		</div>
+		<section class="contact-details">
+			<h2>What to include</h2>
+			<ul>
+				<li>Your city or ZIP code</li>
+				<li>A short description of the work</li>
+				<li>Your preferred timing</li>
+				<li>Photos of the equipment or work area, if available</li>
+			</ul>
+		</section>
+	</div>
+</SiteLayout>
