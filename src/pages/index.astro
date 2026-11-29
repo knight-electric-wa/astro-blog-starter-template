@@ -1,20 +1,14 @@
 ---
-import EstimateForm from '../components/EstimateForm.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { SITE_DESCRIPTION } from '../consts';
 ---
 
 <SiteLayout title="Residential and Commercial Electrician | Pierce and King Counties | Knight Electric" description={SITE_DESCRIPTION}>
 	<section class="hero">
-		<div class="container hero-inner">
-			<div>
-				<h1>Electrical service for homes and businesses</h1>
-				<p class="lead">Knight Electric provides troubleshooting, repairs, panel upgrades, and EV charger installations across Pierce and King counties.</p>
-				<div class="actions">
-					<a class="button button-outline" href="/services">Explore services</a>
-				</div>
-			</div>
-			<EstimateForm />
+		<div class="container">
+			<h1>Electrical work.<br />Done right.</h1>
+			<p class="lead">Professional electrical services for homeowners and businesses throughout Pierce and King counties.</p>
+			<a class="button" href="/contact">Request an estimate <span aria-hidden="true">→</span></a>
 		</div>
 	</section>
 	<section class="container section" aria-labelledby="services-heading">
