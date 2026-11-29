@@ -10,6 +10,7 @@ export default defineConfig({
 	site: "https://knightwa.com",
 	integrations: [mdx(), sitemap()],
 	adapter: cloudflare({
+		imageService: "passthrough",
 		platformProxy: {
 			enabled: true,
 		},
