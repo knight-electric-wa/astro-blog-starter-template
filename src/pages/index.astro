@@ -1,6 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { PHONE, PHONE_LINK, SITE_DESCRIPTION } from '../consts';
+import { PHONE_LINK, SITE_DESCRIPTION, TEXT_LINK } from '../consts';
 ---
 
 <SiteLayout title="Residential Electrician in Buckley, WA | Knight Electric" description={SITE_DESCRIPTION}>
@@ -10,7 +10,8 @@ import { PHONE, PHONE_LINK, SITE_DESCRIPTION } from '../consts';
 			<h1>Electrical service for your home</h1>
 			<p class="lead">Get help with electrical troubleshooting, panel upgrades, EV charger installations, and everyday repairs across Pierce and King counties.</p>
 			<div class="actions">
-				<a class="button" href={PHONE_LINK}>Call {PHONE}</a>
+				<a class="button" href={PHONE_LINK}>Call Tony</a>
+				<a class="button button-outline" href={TEXT_LINK}>Text Tony</a>
 				<a class="button button-outline" href="/services">Explore services</a>
 			</div>
 		</div>

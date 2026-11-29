@@ -13,6 +13,6 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 				<a href={href} aria-current={href === currentPath ? 'page' : undefined}>{label}</a>
 			))}
 		</nav>
-		<a class="button button-small" href={PHONE_LINK}>{PHONE}</a>
+		<a class="button button-small" href={PHONE_LINK}>Call {PHONE}</a>
 	</div>
 </header>
