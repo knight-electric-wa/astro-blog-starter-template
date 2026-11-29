@@ -8,8 +8,8 @@
 }
 
 :root {
-	--font-family: system-ui, sans-serif;
-	--font-body: 1rem;
+	--font-family: Michroma, system-ui, sans-serif;
+	--font-body: 0.9375rem;
 	--font-heading: clamp(1.75rem, 4.5vw, 3.5rem);
 	--font-lead: clamp(1.1rem, 2vw, 1.3rem);
 	--color-text: #17242d;
@@ -42,7 +42,6 @@ a { color: inherit; text-underline-offset: 0.22em; }
 a:focus-visible { outline: 3px solid #2378ad; outline-offset: 4px; }
 h1, h2, h3 {
 	margin: 0 0 0.6em;
-	font-family: Michroma, var(--font-family);
 	font-weight: 400;
 	line-height: 1.3;
 }
@@ -75,11 +74,14 @@ p { margin: 0 0 1em; }
 	padding-block: 1.1rem;
 }
 
-.wordmark img { display: block; width: clamp(8rem, 19vw, 11rem); }
+.wordmark { display: flex; align-items: center; gap: 0.5rem; }
+.wordmark img { display: block; }
+.brand-mark { width: clamp(1.9rem, 5vw, 3.25rem); }
+.brand-name { width: clamp(6rem, 16vw, 10rem); }
 .header-contact { display: flex; gap: 0.5rem; }
 
 nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
-nav a { font-weight: 650; text-decoration: none; }
+nav a { text-decoration: none; }
 nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 
 .hero {
@@ -91,18 +93,12 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 
 .hero-inner {
 	display: grid;
-	grid-template-columns: minmax(0, 1fr) clamp(12rem, 25vw, 21rem);
+	grid-template-columns: repeat(2, minmax(0, 1fr));
 	align-items: center;
 	gap: 2rem;
 }
 
-.hero-logo {
-	display: block;
-	width: 100%;
-	padding: 1rem;
-	border-radius: 0.4rem;
-	background: var(--color-surface);
-}
+
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 
 .button {
@@ -112,7 +108,6 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 	border-radius: 0.35rem;
 	background: var(--color-accent);
 	color: var(--color-text);
-	font-weight: 750;
 	text-decoration: none;
 }
 
@@ -136,7 +131,6 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 
 .card p { color: var(--color-muted); }
 .card p:last-child, .card ul:last-child, .footer-inner p { margin-bottom: 0; }
-.text-link { font-weight: 750; }
 .contact-details { margin-top: 2.5rem; }
 .site-footer { background: var(--color-dark); color: #fff; }
 
@@ -155,5 +149,4 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 @media (max-width: 46rem) {
 	.header-inner nav { order: 1; flex-basis: 100%; }
 	.hero-inner { grid-template-columns: 1fr; }
-	.hero-logo { width: min(100%, 14rem); }
 }

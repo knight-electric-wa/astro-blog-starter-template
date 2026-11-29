@@ -1,0 +1,48 @@
+---
+const endpoint = import.meta.env.PUBLIC_ESTIMATE_FORM_ENDPOINT;
+---
+
+<section class="card estimate" id="estimate" aria-labelledby="estimate-heading">
+	<h2 id="estimate-heading">Request an estimate</h2>
+	{!endpoint && <p id="estimate-status">Online requests are unavailable. Please call or text Knight Electric using the header links.</p>}
+	<form action={endpoint} method="post" aria-describedby={endpoint ? undefined : 'estimate-status'}>
+		<fieldset disabled={!endpoint} aria-labelledby="estimate-heading">
+			<label>
+				Name
+				<input name="name" autocomplete="name" required maxlength="100" />
+			</label>
+			<label>
+				Email
+				<input name="email" type="email" autocomplete="email" required maxlength="254" />
+			</label>
+			<label>
+				City or ZIP code
+				<input name="location" required maxlength="100" />
+			</label>
+			<label>
+				Project details
+				<textarea name="message" rows="3" required maxlength="2000"></textarea>
+			</label>
+			<button class="button" type="submit">Send request</button>
+		</fieldset>
+	</form>
+</section>
+
+<style>
+	.estimate { color: var(--color-text); }
+	fieldset { display: grid; gap: 0.85rem; margin: 0; padding: 0; border: 0; min-inline-size: 0; }
+	label { display: grid; gap: 0.3rem; }
+	input, textarea {
+		width: 100%;
+		border: 1px solid var(--color-muted);
+		border-radius: 0.3rem;
+		padding: 0.55rem 0.65rem;
+		font: inherit;
+		color: inherit;
+		background: var(--color-surface);
+	}
+	textarea { resize: vertical; }
+	:is(input, textarea, button):focus-visible { outline: 3px solid #2378ad; outline-offset: 3px; }
+	button { justify-self: start; font: inherit; cursor: pointer; }
+	fieldset:disabled :is(input, textarea, button) { opacity: 0.55; cursor: not-allowed; }
+</style>

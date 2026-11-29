@@ -7,7 +7,10 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
 	<div class="container header-inner">
-		<a class="wordmark" href="/"><img src="/knight-electric-wordmark.webp" alt={SITE_TITLE} width="540" height="125" /></a>
+		<a class="wordmark" href="/">
+			<img class="brand-mark" src="/knight-electric-mark.webp" alt="" width="192" height="209" />
+			<img class="brand-name" src="/knight-electric-wordmark.webp" alt={SITE_TITLE} width="540" height="125" />
+		</a>
 		<nav aria-label="Main navigation">
 			{NAVIGATION.map(({ href, label }) => (
 				<a href={href} aria-current={href === currentPath ? 'page' : undefined}>{label}</a>
