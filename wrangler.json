@@ -10,5 +10,6 @@
 	"observability": {
 		"enabled": true
 	},
+	"previews": {},
 	"upload_source_maps": true
 }
