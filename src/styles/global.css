@@ -20,12 +20,12 @@
 	--font-body: 1rem;
 	--font-heading: clamp(2.4rem, 6vw, 4.4rem);
 	--font-lead: clamp(1.1rem, 2vw, 1.3rem);
-	--color-text: #17242d;
+	--color-text: var(--color-dark);
 	--color-muted: #485962;
-	--color-background: #fbfaf7;
-	--color-surface: #fff;
-	--color-dark: #151617;
-	--color-accent: #f0efec;
+	--color-background: var(--color-light);
+	--color-surface: var(--color-light);
+	--color-dark: #202124;
+	--color-light: #F7F6F2;
 	--color-border: #d9ddd9;
 	--content-width: 72rem;
 	--page-gutter: clamp(1rem, 4vw, 2.5rem);
@@ -69,7 +69,7 @@ p { margin: 0 0 1em; }
 .lead { max-width: 55ch; font-size: var(--font-lead); }
 .prose { max-width: 65ch; margin-bottom: 1.5rem; }
 
-.site-header { background: var(--color-dark); color: #f8f7f5; }
+.site-header { background: var(--color-dark); color: var(--color-light); }
 
 .header-inner {
 	display: grid;
@@ -116,8 +116,26 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 
 .hero {
 	padding-block: clamp(3rem, 8vw, 6.5rem);
-	color: #f8f7f5;
+	color: var(--color-light);
 	background: var(--color-dark);
+}
+
+.hero-inner {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+	align-items: center;
+	gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.hero-art {
+	display: block;
+	width: min(100%, 25rem);
+	justify-self: center;
+}
+
+@media (max-width: 46rem) {
+	.hero-inner { grid-template-columns: 1fr; }
+	.hero-art { width: min(72%, 17rem); }
 }
 
 .hero .lead { color: #d0cecb; margin-bottom: 1.5rem; }
@@ -126,9 +144,9 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 .button {
 	display: inline-block;
 	padding: 0.65rem 1.1rem;
-	border: 1px solid transparent;
+	border: 1px solid currentColor;
 	border-radius: 0.15rem;
-	background: var(--color-accent);
+	background: var(--color-light);
 	color: var(--color-text);
 	font-weight: 700;
 	text-decoration: none;
@@ -155,7 +173,7 @@ nav a:hover, nav a[aria-current='page'] { text-decoration: underline; }
 .card p { color: var(--color-muted); }
 .card p:last-child, .card ul:last-child, .footer-inner p { margin-bottom: 0; }
 .contact-details { margin-top: 2.5rem; }
-.site-footer { background: var(--color-dark); color: #fff; }
+.site-footer { background: var(--color-dark); color: var(--color-light); }
 
 .skip-link {
 	position: absolute;
