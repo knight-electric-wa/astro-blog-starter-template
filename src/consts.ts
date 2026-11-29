@@ -1,5 +1,5 @@
 export const SITE_TITLE = 'Knight Electric';
-export const SITE_DESCRIPTION = 'Residential electrical service across Pierce and King counties, based in Buckley, WA.';
+export const SITE_DESCRIPTION = 'Residential electrical service across Pierce and King counties.';
 export const PHONE = '206-960-2575';
 export const PHONE_NUMBER = '+12069602575';
 export const PHONE_LINK = `tel:${PHONE_NUMBER}`;

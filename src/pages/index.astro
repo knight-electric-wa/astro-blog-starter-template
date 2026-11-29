@@ -1,19 +1,19 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { PHONE_LINK, SITE_DESCRIPTION, TEXT_LINK } from '../consts';
+import { SITE_DESCRIPTION } from '../consts';
 ---
 
-<SiteLayout title="Residential Electrician in Buckley, WA | Knight Electric" description={SITE_DESCRIPTION}>
+<SiteLayout title="Residential Electrician Serving Pierce and King Counties | Knight Electric" description={SITE_DESCRIPTION}>
 	<section class="hero">
-		<div class="container">
-			<p class="eyebrow">Buckley, Washington</p>
-			<h1>Electrical service for your home</h1>
-			<p class="lead">Get help with electrical troubleshooting, panel upgrades, EV charger installations, and everyday repairs across Pierce and King counties.</p>
-			<div class="actions">
-				<a class="button" href={PHONE_LINK}>Call Tony</a>
-				<a class="button button-outline" href={TEXT_LINK}>Text Tony</a>
-				<a class="button button-outline" href="/services">Explore services</a>
+		<div class="container hero-inner">
+			<div>
+				<h1>Electrical service for your home</h1>
+				<p class="lead">Get help with electrical troubleshooting, panel upgrades, EV charger installations, and everyday repairs across Pierce and King counties.</p>
+				<div class="actions">
+					<a class="button button-outline" href="/services">Explore services</a>
+				</div>
 			</div>
+			<img class="hero-logo" src="/knight-electric-logo.webp" alt="" width="720" height="810" fetchpriority="high" />
 		</div>
 	</section>
 	<section class="container section" aria-labelledby="services-heading">

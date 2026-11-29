@@ -1,5 +1,5 @@
 ---
-import { NAVIGATION, PHONE, PHONE_LINK, SITE_TITLE } from '../consts';
+import { NAVIGATION, PHONE, PHONE_LINK, SITE_TITLE, TEXT_LINK } from '../consts';
 
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---
@@ -7,12 +7,15 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
 	<div class="container header-inner">
-		<a class="wordmark" href="/">{SITE_TITLE}</a>
+		<a class="wordmark" href="/"><img src="/knight-electric-wordmark.webp" alt={SITE_TITLE} width="540" height="125" /></a>
 		<nav aria-label="Main navigation">
 			{NAVIGATION.map(({ href, label }) => (
 				<a href={href} aria-current={href === currentPath ? 'page' : undefined}>{label}</a>
 			))}
 		</nav>
-		<a class="button button-small" href={PHONE_LINK}>Call {PHONE}</a>
+		<div class="header-contact">
+			<a class="button button-small" href={PHONE_LINK} aria-label={`Call Knight Electric at ${PHONE}`}>Call</a>
+			<a class="button button-small button-outline" href={TEXT_LINK} aria-label="Text Knight Electric">Text</a>
+		</div>
 	</div>
 </header>
