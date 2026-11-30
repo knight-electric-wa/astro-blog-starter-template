@@ -1,5 +1,13 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
+export const SITE_TITLE = 'Knight Electric';
+export const SITE_DESCRIPTION = 'Residential and commercial electrical service across Pierce and King counties.';
+export const PHONE = '206-960-2575';
+export const PHONE_NUMBER = '+12069602575';
+export const PHONE_LINK = `tel:${PHONE_NUMBER}`;
+export const TEXT_LINK = `sms:${PHONE_NUMBER}`;
 
-export const SITE_TITLE = "Astro Blog";
-export const SITE_DESCRIPTION = "Welcome to my website!";
+export const NAVIGATION = [
+	{ href: '/', label: 'Home' },
+	{ href: '/services', label: 'Services' },
+	{ href: '/about', label: 'About' },
+	{ href: '/contact', label: 'Contact' },
+];
