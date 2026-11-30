@@ -1,5 +1,16 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+
+const serviceAreas = [
+	{
+		county: 'Pierce County',
+		cities: ['Bonney Lake', 'DuPont', 'Edgewood', 'Fife', 'Gig Harbor', 'Lakewood', 'Puyallup', 'Sumner', 'Tacoma', 'University Place'],
+	},
+	{
+		county: 'King County',
+		cities: ['Auburn', 'Bellevue', 'Federal Way', 'Kent', 'Kirkland', 'Redmond', 'Renton', 'Sammamish', 'Seattle', 'Shoreline'],
+	},
+];
 ---
 
 <SiteLayout title="Contact Knight Electric | Pierce and King Counties" description="Call or text Knight Electric to request an electrical estimate or schedule residential or commercial service in Pierce or King County.">
@@ -17,7 +28,17 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 		</section>
 		<section class="contact-details">
 			<h2>Service areas</h2>
-			<p>Knight Electric provides residential and commercial electrical service throughout Pierce County and King County.</p>
+			<p>Knight Electric provides residential and commercial electrical service throughout Pierce and King counties, including the cities below.</p>
+			<div class="card-grid">
+				{serviceAreas.map(({ county, cities }) => (
+					<div class="card">
+						<h3>{county}</h3>
+						<ul>
+							{cities.map((city) => <li>{city}</li>)}
+						</ul>
+					</div>
+				))}
+			</div>
 		</section>
 	</div>
 </SiteLayout>
